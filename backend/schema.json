@@ -1,0 +1,262 @@
+{
+  "$defs": {
+    "DefinedTerm": {
+      "additionalProperties": false,
+      "properties": {
+        "term": {
+          "description": "The defined term (capitalized)",
+          "title": "Term",
+          "type": "string"
+        },
+        "definition": {
+          "description": "The full definition text",
+          "title": "Definition",
+          "type": "string"
+        },
+        "section_id": {
+          "description": "Section where the term is defined",
+          "title": "Section Id",
+          "type": "string"
+        },
+        "quote": {
+          "description": "Exact quote from contract text",
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "term",
+        "definition",
+        "section_id",
+        "quote"
+      ],
+      "title": "DefinedTerm",
+      "type": "object"
+    },
+    "Obligation": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "$ref": "#/$defs/ObligationKind",
+          "description": "Type of obligation"
+        },
+        "subject": {
+          "description": "Short snake_case label of WHAT the obligation is",
+          "title": "Subject",
+          "type": "string"
+        },
+        "party": {
+          "description": "Who owes the obligation",
+          "title": "Party",
+          "type": "string"
+        },
+        "value": {
+          "description": "Numeric value of the obligation",
+          "title": "Value",
+          "type": "number"
+        },
+        "unit": {
+          "$ref": "#/$defs/Unit",
+          "description": "Unit of the value"
+        },
+        "section_id": {
+          "description": "Section where the obligation is stated",
+          "title": "Section Id",
+          "type": "string"
+        },
+        "quote": {
+          "description": "Exact quote from contract text",
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "subject",
+        "party",
+        "value",
+        "unit",
+        "section_id",
+        "quote"
+      ],
+      "title": "Obligation",
+      "type": "object"
+    },
+    "ObligationKind": {
+      "enum": [
+        "payment_due",
+        "notice_period",
+        "term_length",
+        "deadline"
+      ],
+      "title": "ObligationKind",
+      "type": "string"
+    },
+    "Reference": {
+      "additionalProperties": false,
+      "properties": {
+        "from_section": {
+          "description": "Section where the reference appears",
+          "title": "From Section",
+          "type": "string"
+        },
+        "target_raw": {
+          "description": "Raw reference text, e.g. 'Section 4.2(b)'",
+          "title": "Target Raw",
+          "type": "string"
+        },
+        "target_id": {
+          "description": "Normalized section ID, e.g. '4.2(b)'",
+          "title": "Target Id",
+          "type": "string"
+        },
+        "quote": {
+          "description": "Exact quote containing the reference",
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "from_section",
+        "target_raw",
+        "target_id",
+        "quote"
+      ],
+      "title": "Reference",
+      "type": "object"
+    },
+    "Section": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "description": "Contract's own numbering, e.g. '4', '4.2', '4.2(b)'",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Optional section title",
+          "title": "Title"
+        },
+        "text": {
+          "description": "Full section text",
+          "title": "Text",
+          "type": "string"
+        },
+        "start": {
+          "description": "Character offset into original document",
+          "title": "Start",
+          "type": "integer"
+        },
+        "end": {
+          "description": "Character offset into original document",
+          "title": "End",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "text",
+        "start",
+        "end"
+      ],
+      "title": "Section",
+      "type": "object"
+    },
+    "TermUse": {
+      "additionalProperties": false,
+      "properties": {
+        "term": {
+          "description": "The term used",
+          "title": "Term",
+          "type": "string"
+        },
+        "section_id": {
+          "description": "Section where the term is used",
+          "title": "Section Id",
+          "type": "string"
+        },
+        "quote": {
+          "description": "Exact quote where the term appears",
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "term",
+        "section_id",
+        "quote"
+      ],
+      "title": "TermUse",
+      "type": "object"
+    },
+    "Unit": {
+      "enum": [
+        "days",
+        "weeks",
+        "months",
+        "years",
+        "percent",
+        "currency"
+      ],
+      "title": "Unit",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "raw_text": {
+      "description": "Original contract text",
+      "title": "Raw Text",
+      "type": "string"
+    },
+    "sections": {
+      "items": {
+        "$ref": "#/$defs/Section"
+      },
+      "title": "Sections",
+      "type": "array"
+    },
+    "defined_terms": {
+      "items": {
+        "$ref": "#/$defs/DefinedTerm"
+      },
+      "title": "Defined Terms",
+      "type": "array"
+    },
+    "term_uses": {
+      "items": {
+        "$ref": "#/$defs/TermUse"
+      },
+      "title": "Term Uses",
+      "type": "array"
+    },
+    "references": {
+      "items": {
+        "$ref": "#/$defs/Reference"
+      },
+      "title": "References",
+      "type": "array"
+    },
+    "obligations": {
+      "items": {
+        "$ref": "#/$defs/Obligation"
+      },
+      "title": "Obligations",
+      "type": "array"
+    }
+  },
+  "required": [
+    "raw_text"
+  ],
+  "title": "Contract",
+  "type": "object"
+}

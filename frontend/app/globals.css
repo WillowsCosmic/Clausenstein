@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --accent-purple: #8b5cf6;
+  --accent-orange: #f97316;
+  --accent-red: #ef4444;
+  --accent-amber: #f59e0b;
+  --accent-gray: #6b7280;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+@layer base {
+  * {
+    @apply border-gray-800;
+  }
+}
+
+.halloween-decoration {
+  background-image: 
+    radial-gradient(var(--accent-purple) 1px, transparent 1px),
+    radial-gradient(var(--accent-orange) 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+  opacity: 0.1;
+}
+
+.glow-highlight {
+  animation: highlightPulse 1.5s ease-in-out;
+}
+
+@keyframes highlightPulse {
+  0% { background-color: var(--accent-purple); box-shadow: 0 0 20px var(--accent-purple); }
+  50% { background-color: var(--accent-orange); box-shadow: 0 0 40px var(--accent-orange); }
+  100% { background-color: transparent; box-shadow: none; }
+}
+
+.severity-high {
+  @apply text-red-500 bg-red-900/20 border-red-500/30;
+}
+
+.severity-medium {
+  @apply text-amber-500 bg-amber-900/20 border-amber-500/30;
+}
+
+.severity-low {
+  @apply text-gray-400 bg-gray-800/30 border-gray-600/30;
+}
+
+.focus-ring:focus {
+  @apply outline-none ring-2 ring-purple-500 ring-offset-2 ring-offset-gray-900;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-900;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-700 rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-600;
+}

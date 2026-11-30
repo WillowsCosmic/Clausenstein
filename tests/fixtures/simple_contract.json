@@ -1,0 +1,68 @@
+{
+  "raw_text": "Agreement between Party A and Party B.\n\nSection 1. Definitions\n\n\"Party A\" means the first party.\n\"Party B\" means the second party.\n\nSection 2. Payments\n\nParty A shall pay Party B $100 within 30 days of invoice.\n\nSection 3. Termination\n\nEither party may terminate with 14 days written notice.",
+  "sections": [
+    {
+      "id": "1",
+      "title": "Definitions",
+      "text": "Section 1. Definitions\n\n\"Party A\" means the first party.\n\"Party B\" means the second party.",
+      "start": 0,
+      "end": 120
+    },
+    {
+      "id": "2",
+      "title": "Payments",
+      "text": "Section 2. Payments\n\nParty A shall pay Party B $100 within 30 days of invoice.",
+      "start": 121,
+      "end": 240
+    },
+    {
+      "id": "3",
+      "title": "Termination",
+      "text": "Section 3. Termination\n\nEither party may terminate with 14 days written notice.",
+      "start": 241,
+      "end": 350
+    }
+  ],
+  "defined_terms": [
+    {
+      "term": "Party A",
+      "definition": "the first party",
+      "section_id": "1",
+      "quote": "\"Party A\" means the first party."
+    },
+    {
+      "term": "Party B",
+      "definition": "the second party",
+      "section_id": "1",
+      "quote": "\"Party B\" means the second party."
+    }
+  ],
+  "term_uses": [
+    {
+      "term": "Party A",
+      "section_id": "2",
+      "quote": "Party A shall pay Party B $100 within 30 days of invoice."
+    }
+  ],
+  "references": [],
+  "obligations": [
+    {
+      "kind": "payment_due",
+      "subject": "invoice_payment",
+      "party": "Party A",
+      "value": 100.0,
+      "unit": "currency",
+      "section_id": "2",
+      "quote": "Party A shall pay Party B $100 within 30 days of invoice."
+    },
+    {
+      "kind": "notice_period",
+      "subject": "termination_notice",
+      "party": "either_party",
+      "value": 14.0,
+      "unit": "days",
+      "section_id": "3",
+      "quote": "Either party may terminate with 14 days written notice."
+    }
+  ]
+}

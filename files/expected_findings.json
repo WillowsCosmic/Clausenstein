@@ -1,0 +1,35 @@
+{
+  "clean.txt": [],
+  "buggy.txt": [
+    {
+      "check_name": "undefined_terms",
+      "severity": "medium",
+      "section_ids": ["2.2", "4.1"],
+      "term": "Deliverables",
+      "note": "Used in 2.2 and 4.1 but never defined in Section 1."
+    },
+    {
+      "check_name": "broken_references",
+      "severity": "high",
+      "section_ids": ["5.3"],
+      "target": "9.3",
+      "note": "Contract ends at Section 8, so Section 9.3 does not exist."
+    },
+    {
+      "check_name": "conflicting_values",
+      "severity": "high",
+      "section_ids": ["3.1", "6.2"],
+      "subject": "invoice_payment",
+      "values_days": [30, 15],
+      "note": "Client's invoice payment window is 30 days in 3.1 and 15 days in 6.2."
+    },
+    {
+      "check_name": "dead_termination",
+      "severity": "high",
+      "section_ids": ["5.1", "5.2"],
+      "term_days": 60,
+      "notice_days": 90,
+      "note": "90-day notice is longer than the whole 60-day term."
+    }
+  ]
+}

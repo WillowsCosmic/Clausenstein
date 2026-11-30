@@ -1,0 +1,44 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Extraction cache (can hold stale or failed results)
+backend/extract/.cache/
+
+# Node / Next.js
+node_modules/
+.next/
+frontend/.next/
+frontend/out/
+next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+.vercel
+
+# Generated output
+scripts/out/
+report.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+kiroenv/

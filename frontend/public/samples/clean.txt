@@ -1,0 +1,18 @@
+Agreement between Party A and Party B.
+
+Section 1. Definitions
+
+"Party A" means the first party.
+"Party B" means the second party.
+
+Section 2. Payment Terms
+
+Party A shall pay Party B within 30 days of invoice.
+
+Section 3. Termination
+
+Either party may terminate this agreement with 15 days written notice.
+
+Section 4. Term
+
+This agreement shall commence on the Effective Date and continue for one year (365 days).
