@@ -43,8 +43,8 @@ def test_dead_termination_positive():
     assert len(findings) == 1
     assert findings[0].check_name == "dead_termination"
     assert findings[0].severity == "high"
-    assert "90.0 days" in findings[0].explanation
-    assert "60.0 days" in findings[0].explanation
+    assert "90 days" in findings[0].explanation
+    assert "60 days" in findings[0].explanation
 
 
 def test_dead_termination_negative():

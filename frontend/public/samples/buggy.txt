@@ -1,23 +1,61 @@
-Agreement between Party A and Party B.
+FREELANCE SERVICES AGREEMENT
 
-Section 1. Definitions
+This Freelance Services Agreement (the "Agreement") is made between Northwind Studio ("Client") and Maya Rao ("Contractor"). It takes effect on the Effective Date.
 
-"Party A" means the first party.
-"Party B" means the second party.
-"Indemnitor" means the party providing indemnification.
+1. DEFINITIONS
 
-Section 2. Payment Terms
+1.1 "Services" means the design and development work described in the Statement of Work.
 
-Party A shall pay Party B within 30 days of invoice.
+1.2 "Statement of Work" means the written description of the work that both parties have agreed to in writing.
 
-Section 3. Termination
+1.3 "Effective Date" means the date on which both parties have signed this Agreement.
 
-Either party may terminate this agreement with 60 days written notice.
+1.4 "Fees" means the amounts stated in the Statement of Work.
 
-Section 4. Term
+2. SERVICES
 
-This agreement shall commence on the Effective Date and continue for 30 days.
+2.1 Contractor will perform the Services described in the Statement of Work.
 
-Section 5. Indemnification
+2.2 Contractor will provide the Deliverables to Client by the dates stated in the Statement of Work.
 
-The Indemnitor shall indemnify Party A against claims.
+3. FEES AND PAYMENT
+
+3.1 Client will pay the Fees within thirty (30) days of receiving each invoice from Contractor.
+
+3.2 Contractor will issue each invoice after delivery of the relevant work under Section 2.2.
+
+4. OWNERSHIP
+
+4.1 After Client has paid in full under Section 3.1, ownership of the Deliverables passes to Client.
+
+4.2 Contractor keeps ownership of any tools or methods that Contractor owned before the Effective Date.
+
+5. TERM AND TERMINATION
+
+5.1 This Agreement begins on the Effective Date and continues for sixty (60) days.
+
+5.2 Either party may end this Agreement by giving ninety (90) days' written notice to the other party.
+
+5.3 If this Agreement ends early, Client will pay any unpaid Fees for the Services performed up to the end date, as set out in Section 9.3.
+
+6. INVOICING
+
+6.1 Contractor will invoice Client at the end of each month for Services performed in that month.
+
+6.2 Each invoice is due within fifteen (15) days of receipt.
+
+7. CONFIDENTIALITY
+
+7.1 Each party will keep the other party's non-public business information confidential while this Agreement is in effect and after it ends.
+
+8. GENERAL
+
+8.1 This Agreement is the entire agreement between the parties on its subject.
+
+8.2 Any change to this Agreement must be in writing and signed by both parties.
+
+SIGNATURES
+
+Northwind Studio: ______________________   Date: ____________
+
+Maya Rao: ______________________   Date: ____________

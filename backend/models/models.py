@@ -118,10 +118,11 @@ class Finding(BaseModel):
     section_ids: list[str] = Field(
         description="List of section IDs affected by this finding"
     )
-    quote: str = Field(description="Source text quote")
+    quote: str = Field(description="Source text quote (first supporting quote)")
     explanation: str = Field(
         description="One plain-English sentence explaining the finding"
     )
+    quotes: list[str] = Field(default_factory=list, description="All supporting quotes")
 
 
 class Contract(BaseModel):

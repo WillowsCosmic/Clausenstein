@@ -139,11 +139,6 @@ def test_undefined_terms_stoplist():
                 section_id="1",
                 quote="See Section 1 for details.",
             ),
-            TermUse(
-                term="Effective Date",
-                section_id="1",
-                quote="The Effective Date is January 1, 2024.",
-            ),
         ],
         references=[],
         obligations=[],
@@ -203,3 +198,17 @@ def test_undefined_terms_deterministic():
 
     assert len(findings1) == len(findings2)
     assert findings1[0].id == findings2[0].id
+
+def test_undefined_effective_date_is_flagged():
+    """Effective Date is not on the stoplist: using it without defining it is a finding."""
+    contract = Contract(
+        raw_text="The Effective Date is January 1, 2024.",
+        sections=[Section(id="1", title=None, text="Terms", start=0, end=40)],
+        defined_terms=[],
+        term_uses=[TermUse(term="Effective Date", section_id="1", quote="The Effective Date is January 1, 2024.")],
+        references=[],
+        obligations=[],
+    )
+    findings = undefined_terms(contract)
+    assert len(findings) == 1
+    assert "Effective Date" in findings[0].explanation

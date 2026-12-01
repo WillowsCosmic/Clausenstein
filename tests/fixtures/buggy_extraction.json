@@ -1,0 +1,410 @@
+{
+  "raw_text": "FREELANCE SERVICES AGREEMENT This Freelance Services Agreement (the \"Agreement\") is made between Northwind Studio (\"Client\") and Maya Rao (\"Contractor\"). It takes effect on the Effective Date. 1. DEFINITIONS 1.1 \"Services\" means the design and development work described in the Statement of Work. 1.2 \"Statement of Work\" means the written description of the work that both parties have agreed to in writing. 1.3 \"Effective Date\" means the date on which both parties have signed this Agreement. 1.4 \"Fees\" means the amounts stated in the Statement of Work. 2. SERVICES 2.1 Contractor will perform the Services described in the Statement of Work. 2.2 Contractor will provide the Deliverables to Client by the dates stated in the Statement of Work. 3. FEES AND PAYMENT 3.1 Client will pay the Fees within thirty (30) days of receiving each invoice from Contractor. 3.2 Contractor will issue each invoice after delivery of the relevant work under Section 2.2. 4. OWNERSHIP 4.1 After Client has paid in full under Section 3.1, ownership of the Deliverables passes to Client. 4.2 Contractor keeps ownership of any tools or methods that Contractor owned before the Effective Date. 5. TERM AND TERMINATION 5.1 This Agreement begins on the Effective Date and continues for sixty (60) days. 5.2 Either party may end this Agreement by giving ninety (90) days' written notice to the other party. 5.3 If this Agreement ends early, Client will pay any unpaid Fees for the Services performed up to the end date, as set out in Section 9.3. 6. INVOICING 6.1 Contractor will invoice Client at the end of each month for Services performed in that month. 6.2 Each invoice is due within fifteen (15) days of receipt. 7. CONFIDENTIALITY 7.1 Each party will keep the other party's non-public business information confidential while this Agreement is in effect and after it ends. 8. GENERAL 8.1 This Agreement is the entire agreement between the parties on its subject. 8.2 Any change to this Agreement must be in writing and signed by both parties. SIGNATURES Northwind Studio: ______________________ Date: ____________ Maya Rao: ______________________ Date: ____________",
+  "sections": [
+    {
+      "id": "preamble",
+      "title": null,
+      "text": "FREELANCE SERVICES AGREEMENT This Freelance Services Agreement (the \"Agreement\") is made between Northwind Studio (\"Client\") and Maya Rao (\"Contractor\"). It takes effect on the Effective Date.",
+      "start": 0,
+      "end": 192
+    },
+    {
+      "id": "1",
+      "title": "DEFINITIONS",
+      "text": "1. DEFINITIONS",
+      "start": 195,
+      "end": 209
+    },
+    {
+      "id": "1.1",
+      "title": null,
+      "text": "1.1 \"Services\" means the design and development work described in the Statement of Work.",
+      "start": 211,
+      "end": 299
+    },
+    {
+      "id": "1.2",
+      "title": null,
+      "text": "1.2 \"Statement of Work\" means the written description of the work that both parties have agreed to in writing.",
+      "start": 301,
+      "end": 411
+    },
+    {
+      "id": "1.3",
+      "title": null,
+      "text": "1.3 \"Effective Date\" means the date on which both parties have signed this Agreement.",
+      "start": 413,
+      "end": 498
+    },
+    {
+      "id": "1.4",
+      "title": null,
+      "text": "1.4 \"Fees\" means the amounts stated in the Statement of Work.",
+      "start": 500,
+      "end": 561
+    },
+    {
+      "id": "2",
+      "title": "SERVICES",
+      "text": "2. SERVICES",
+      "start": 563,
+      "end": 574
+    },
+    {
+      "id": "2.1",
+      "title": null,
+      "text": "2.1 Contractor will perform the Services described in the Statement of Work.",
+      "start": 576,
+      "end": 652
+    },
+    {
+      "id": "2.2",
+      "title": null,
+      "text": "2.2 Contractor will provide the Deliverables to Client by the dates stated in the Statement of Work.",
+      "start": 654,
+      "end": 754
+    },
+    {
+      "id": "3",
+      "title": "FEES AND PAYMENT",
+      "text": "3. FEES AND PAYMENT",
+      "start": 756,
+      "end": 775
+    },
+    {
+      "id": "3.1",
+      "title": null,
+      "text": "3.1 Client will pay the Fees within thirty (30) days of receiving each invoice from Contractor.",
+      "start": 777,
+      "end": 872
+    },
+    {
+      "id": "3.2",
+      "title": null,
+      "text": "3.2 Contractor will issue each invoice after delivery of the relevant work under Section 2.2.",
+      "start": 874,
+      "end": 967
+    },
+    {
+      "id": "4",
+      "title": "OWNERSHIP",
+      "text": "4. OWNERSHIP",
+      "start": 969,
+      "end": 981
+    },
+    {
+      "id": "4.1",
+      "title": null,
+      "text": "4.1 After Client has paid in full under Section 3.1, ownership of the Deliverables passes to Client.",
+      "start": 983,
+      "end": 1083
+    },
+    {
+      "id": "4.2",
+      "title": null,
+      "text": "4.2 Contractor keeps ownership of any tools or methods that Contractor owned before the Effective Date.",
+      "start": 1085,
+      "end": 1188
+    },
+    {
+      "id": "5",
+      "title": "TERM AND TERMINATION",
+      "text": "5. TERM AND TERMINATION",
+      "start": 1190,
+      "end": 1213
+    },
+    {
+      "id": "5.1",
+      "title": null,
+      "text": "5.1 This Agreement begins on the Effective Date and continues for sixty (60) days.",
+      "start": 1215,
+      "end": 1297
+    },
+    {
+      "id": "5.2",
+      "title": null,
+      "text": "5.2 Either party may end this Agreement by giving ninety (90) days' written notice to the other party.",
+      "start": 1299,
+      "end": 1401
+    },
+    {
+      "id": "5.3",
+      "title": null,
+      "text": "5.3 If this Agreement ends early, Client will pay any unpaid Fees for the Services performed up to the end date, as set out in Section 9.3.",
+      "start": 1403,
+      "end": 1542
+    },
+    {
+      "id": "6",
+      "title": "INVOICING",
+      "text": "6. INVOICING",
+      "start": 1544,
+      "end": 1556
+    },
+    {
+      "id": "6.1",
+      "title": null,
+      "text": "6.1 Contractor will invoice Client at the end of each month for Services performed in that month.",
+      "start": 1558,
+      "end": 1655
+    },
+    {
+      "id": "6.2",
+      "title": null,
+      "text": "6.2 Each invoice is due within fifteen (15) days of receipt.",
+      "start": 1657,
+      "end": 1717
+    },
+    {
+      "id": "7",
+      "title": "CONFIDENTIALITY",
+      "text": "7. CONFIDENTIALITY",
+      "start": 1719,
+      "end": 1737
+    },
+    {
+      "id": "7.1",
+      "title": null,
+      "text": "7.1 Each party will keep the other party's non-public business information confidential while this Agreement is in effect and after it ends.",
+      "start": 1739,
+      "end": 1879
+    },
+    {
+      "id": "8",
+      "title": "GENERAL",
+      "text": "8. GENERAL",
+      "start": 1881,
+      "end": 1891
+    },
+    {
+      "id": "8.1",
+      "title": null,
+      "text": "8.1 This Agreement is the entire agreement between the parties on its subject.",
+      "start": 1893,
+      "end": 1971
+    },
+    {
+      "id": "8.2",
+      "title": null,
+      "text": "8.2 Any change to this Agreement must be in writing and signed by both parties.",
+      "start": 1973,
+      "end": 2052
+    },
+    {
+      "id": "signature",
+      "title": "SIGNATURES",
+      "text": "SIGNATURES Northwind Studio: ______________________ Date: ____________ Maya Rao: ______________________ Date: ____________",
+      "start": 1974,
+      "end": 2099
+    }
+  ],
+  "defined_terms": [
+    {
+      "term": "Agreement",
+      "definition": "This Freelance Services Agreement (the \"Agreement\") is made between Northwind Studio (\"Client\") and Maya Rao (\"Contractor\").",
+      "section_id": "preamble",
+      "quote": "This Freelance Services Agreement (the \"Agreement\")"
+    },
+    {
+      "term": "Client",
+      "definition": "Northwind Studio (\"Client\")",
+      "section_id": "preamble",
+      "quote": "Northwind Studio (\"Client\")"
+    },
+    {
+      "term": "Contractor",
+      "definition": "Maya Rao (\"Contractor\")",
+      "section_id": "preamble",
+      "quote": "Maya Rao (\"Contractor\")"
+    },
+    {
+      "term": "Services",
+      "definition": "\"Services\" means the design and development work described in the Statement of Work.",
+      "section_id": "1.1",
+      "quote": "\"Services\" means the design and development work described in the Statement of Work."
+    },
+    {
+      "term": "Statement of Work",
+      "definition": "\"Statement of Work\" means the written description of the work that both parties have agreed to in writing.",
+      "section_id": "1.2",
+      "quote": "\"Statement of Work\" means the written description of the work that both parties have agreed to in writing."
+    },
+    {
+      "term": "Effective Date",
+      "definition": "\"Effective Date\" means the date on which both parties have signed this Agreement.",
+      "section_id": "1.3",
+      "quote": "\"Effective Date\" means the date on which both parties have signed this Agreement."
+    },
+    {
+      "term": "Fees",
+      "definition": "\"Fees\" means the amounts stated in the Statement of Work.",
+      "section_id": "1.4",
+      "quote": "\"Fees\" means the amounts stated in the Statement of Work."
+    }
+  ],
+  "term_uses": [
+    {
+      "term": "Effective Date",
+      "section_id": "preamble",
+      "quote": "It takes effect on the Effective Date."
+    },
+    {
+      "term": "Statement of Work",
+      "section_id": "1.1",
+      "quote": "described in the Statement of Work."
+    },
+    {
+      "term": "Agreement",
+      "section_id": "1.3",
+      "quote": "signed this Agreement."
+    },
+    {
+      "term": "Statement of Work",
+      "section_id": "1.4",
+      "quote": "stated in the Statement of Work."
+    },
+    {
+      "term": "Services",
+      "section_id": "2.1",
+      "quote": "perform the Services described"
+    },
+    {
+      "term": "Statement of Work",
+      "section_id": "2.1",
+      "quote": "described in the Statement of Work."
+    },
+    {
+      "term": "Deliverables",
+      "section_id": "2.2",
+      "quote": "provide the Deliverables to Client"
+    },
+    {
+      "term": "Statement of Work",
+      "section_id": "2.2",
+      "quote": "stated in the Statement of Work."
+    },
+    {
+      "term": "Fees",
+      "section_id": "3.1",
+      "quote": "pay the Fees within thirty (30) days"
+    },
+    {
+      "term": "Deliverables",
+      "section_id": "4.1",
+      "quote": "ownership of the Deliverables passes to Client."
+    },
+    {
+      "term": "Effective Date",
+      "section_id": "4.2",
+      "quote": "owned before the Effective Date."
+    },
+    {
+      "term": "Agreement",
+      "section_id": "5.1",
+      "quote": "This Agreement begins on the Effective Date"
+    },
+    {
+      "term": "Effective Date",
+      "section_id": "5.1",
+      "quote": "begins on the Effective Date and continues"
+    },
+    {
+      "term": "Agreement",
+      "section_id": "5.2",
+      "quote": "end this Agreement by giving"
+    },
+    {
+      "term": "Agreement",
+      "section_id": "5.3",
+      "quote": "If this Agreement ends early"
+    },
+    {
+      "term": "Fees",
+      "section_id": "5.3",
+      "quote": "pay any unpaid Fees for the Services"
+    },
+    {
+      "term": "Services",
+      "section_id": "5.3",
+      "quote": "Fees for the Services performed"
+    },
+    {
+      "term": "Services",
+      "section_id": "6.1",
+      "quote": "Services performed in that month."
+    },
+    {
+      "term": "Agreement",
+      "section_id": "7.1",
+      "quote": "while this Agreement is in effect"
+    },
+    {
+      "term": "Agreement",
+      "section_id": "8.1",
+      "quote": "This Agreement is the entire agreement"
+    },
+    {
+      "term": "Agreement",
+      "section_id": "8.2",
+      "quote": "change to this Agreement must be in writing"
+    }
+  ],
+  "references": [
+    {
+      "from_section": "3.2",
+      "target_raw": "Section 2.2",
+      "target_id": "2.2",
+      "quote": "under Section 2.2."
+    },
+    {
+      "from_section": "4.1",
+      "target_raw": "Section 3.1",
+      "target_id": "3.1",
+      "quote": "under Section 3.1,"
+    },
+    {
+      "from_section": "5.3",
+      "target_raw": "Section 9.3",
+      "target_id": "9.3",
+      "quote": "as set out in Section 9.3."
+    }
+  ],
+  "obligations": [
+    {
+      "kind": "payment_due",
+      "subject": "invoice_payment",
+      "party": "Client",
+      "value": 30.0,
+      "unit": "days",
+      "section_id": "3.1",
+      "quote": "Client will pay the Fees within thirty (30) days of receiving each invoice from Contractor."
+    },
+    {
+      "kind": "term_length",
+      "subject": "contract_term",
+      "party": "Client",
+      "value": 60.0,
+      "unit": "days",
+      "section_id": "5.1",
+      "quote": "This Agreement begins on the Effective Date and continues for sixty (60) days."
+    },
+    {
+      "kind": "notice_period",
+      "subject": "termination_notice",
+      "party": "Either party",
+      "value": 90.0,
+      "unit": "days",
+      "section_id": "5.2",
+      "quote": "Either party may end this Agreement by giving ninety (90) days' written notice to the other party."
+    },
+    {
+      "kind": "payment_due",
+      "subject": "invoice_payment",
+      "party": "Client",
+      "value": 15.0,
+      "unit": "days",
+      "section_id": "6.2",
+      "quote": "Each invoice is due within fifteen (15) days of receipt."
+    }
+  ]
+}

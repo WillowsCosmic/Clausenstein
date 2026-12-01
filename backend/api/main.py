@@ -53,7 +53,7 @@ class AskResponse(BaseModel):
 
 
 @app.post("/analyze", response_model=AnalyzeResponse)
-async def analyze_text(request: AnalyzeRequest):
+def analyze_text(request: AnalyzeRequest):
     """Analyze a contract and return findings."""
     try:
         if request.is_pdf:
@@ -71,6 +71,8 @@ async def analyze_text(request: AnalyzeRequest):
             contract=contract.model_dump(),
             findings=[f.model_dump() for f in findings],
         )
+    except HTTPException:
+        raise
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 
@@ -113,12 +115,14 @@ async def analyze_file(
             contract=contract.model_dump(),
             findings=[f.model_dump() for f in findings],
         )
+    except HTTPException:
+        raise
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 
 
 @app.post("/ask", response_model=AskResponse)
-async def ask_question(request: AskRequest):
+def ask_question(request: AskRequest):
     """Answer a question about a contract and its findings."""
     try:
         # Basic Q&A implementation - in production, use LLM with context
@@ -200,6 +204,8 @@ async def ask_question(request: AskRequest):
             )
 
         return AskResponse(answer=answer)
+    except HTTPException:
+        raise
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 

@@ -1,9 +1,12 @@
 """Tests for FastAPI endpoints."""
 
 import pytest
+from pathlib import Path
 from fastapi.testclient import TestClient
+from unittest.mock import patch
 
 from backend.api.main import app
+from backend.models import Contract
 
 client = TestClient(app)
 
@@ -16,14 +19,24 @@ def test_health_endpoint():
 
 
 def test_analyze_endpoint():
-    """Test analyze endpoint."""
-    response = client.post(
-        "/analyze",
-        json={
-            "text": "Agreement between Party A and Party B.\n\nSection 1. Definitions\n\n\"Party A\" means the first party.",
-            "is_pdf": False,
-        },
-    )
+    """Test analyze endpoint with patched extraction."""
+    # Load buggy_extraction.json fixture
+    fixtures_dir = Path(__file__).parent / "fixtures"
+    fixture_path = fixtures_dir / "buggy_extraction.json"
+    buggy_contract = Contract.model_validate_json(fixture_path.read_text())
+    
+    # Mock extract_from_text to return the fixture
+    with patch("backend.api.main.extract_from_text") as mock_extract:
+        mock_extract.return_value = buggy_contract
+        
+        response = client.post(
+            "/analyze",
+            json={
+                "text": "Test contract text",
+                "is_pdf": False,
+            },
+        )
+    
     assert response.status_code == 200
     data = response.json()
     assert "contract_id" in data
@@ -31,6 +44,27 @@ def test_analyze_endpoint():
     assert "findings" in data
     assert data["contract"]["raw_text"] is not None
     assert isinstance(data["findings"], list)
+    # Should have exactly 4 findings from the buggy fixture
+    assert len(data["findings"]) == 4
+
+
+def test_analyze_endpoint_extraction_failure():
+    """Test analyze endpoint when extraction fails."""
+    # Mock extract_from_text to raise an error
+    with patch("backend.api.main.extract_from_text") as mock_extract:
+        mock_extract.side_effect = RuntimeError("extraction failed")
+        
+        response = client.post(
+            "/analyze",
+            json={
+                "text": "Test contract text",
+                "is_pdf": False,
+            },
+        )
+    
+    assert response.status_code == 500
+    data = response.json()
+    assert "extraction failed" in data["detail"]
 
 
 def test_ask_endpoint():
